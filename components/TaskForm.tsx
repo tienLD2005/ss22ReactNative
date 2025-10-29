@@ -75,7 +75,7 @@ const TaskForm: React.FC<TaskFormProps> = ({
       />
 
       <View style={styles.buttonContainer}>
-        <Button title={isEdit ? "Cập nhật" : "Thêm mới"} onPress={onSubmit} />
+        <Button title={isEdit ? "Cập nhật" : "Lưu"} onPress={onSubmit} />
       </View>
     </View>
   );
